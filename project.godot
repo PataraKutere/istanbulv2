@@ -1,0 +1,16 @@
+config_version=5
+
+[application]
+config/name="ŞEHİR 34"
+config/version="0.1.0"
+run/main_scene="res://main.tscn"
+
+[display]
+window/size/viewport_width=1280
+window/size/viewport_height=720
+window/handheld/orientation=0
+window/stretch/mode="canvas_items"
+
+[rendering]
+renderer/rendering_method="mobile"
+renderer/rendering_method.mobile="mobile"
